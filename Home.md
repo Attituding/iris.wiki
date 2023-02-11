@@ -1,1 +1,1 @@
-Welcome to the iris wiki!
+Welcome to the Iris wiki!
